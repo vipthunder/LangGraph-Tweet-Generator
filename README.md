@@ -16,26 +16,7 @@ An AI-powered multi-agent system that generates, evaluates, and improves tweets 
 ## Workflow
 <img width="292" height="372" alt="image" src="https://github.com/user-attachments/assets/495c552f-9e8e-41ef-9d5e-f6f3c9b43440" />
 
-```text
-User Topic 
-
-    │
-    ▼
-Generate Tweet
-    │
-    ▼
-Evaluate Tweet
-    │
-    ├──────────────► Approved → End
-    │
-    ▼
-Optimize Tweet
-    │
-    ▼
-Re-evaluate
-    │
-   ...
-```
+---
 
 ## Tech Stack
 
